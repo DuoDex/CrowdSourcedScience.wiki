@@ -10,6 +10,6 @@ Also, be aware that any contributions to this repo will be made under the CC0-li
 ## How to contribute
 There are 3 ways in which you can contribute:
 
-* Add a science message
-* Add support for a new experiment
-* Add support for a new planet
+* [Add a science message](https://github.com/DuoDex/CrowdSourcedScience/wiki/Add-a-science-message)
+* [Add support for a new experiment](https://github.com/DuoDex/CrowdSourcedScience/wiki/Add-support-for-a-new-experiment)
+* [Add support for a new planet](https://github.com/DuoDex/CrowdSourcedScience/wiki/Add-support-for-a-new-planet)
