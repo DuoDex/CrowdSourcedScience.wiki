@@ -17,7 +17,7 @@ Before you start you will need to know the experiment ID (eID for short) of the 
         // entry just before '//LAST_ENTRY' or with similar entries.
         // "Insert a list of valid combinations of planet/biome/situation for this experiment here"
         //LAST_ENTRY
-        }
+    }
 }
 ```
 * Place a copy of the file in every default and biome folder for each planet. If the experiment is insensitive to a biome in all situations you may simply add it to the default folder.  
