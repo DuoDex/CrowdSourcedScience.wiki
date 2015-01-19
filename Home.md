@@ -11,6 +11,6 @@ On these pages we'll explain the tools and methods you will need to contribute t
 ## How to contribute
 Once you have read over the requirements above you are ready to decide how you would like to add to CSS. There are 3 ways in which you can contribute:
 
-* By adding new [[science reports|Add a science message]]
+* By adding new [[science reports|Add a science report]]
 * By adding support for a [[new experiment|Add support for a new experiment]]
 * By adding support for a [[new planet|Add support for a new planet]]
