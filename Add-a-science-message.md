@@ -1,21 +1,39 @@
-Adding a science message is pretty simple and there are 2 ways to do so:
+Adding a new science report is fairly simple, and there are two ways to do so. For each of them you should first:  
 
-## Per issue
-Please use only if you want to touch up a few files occasionally.
+* Decide how to word your science report. This is important, as the exact text you choose will be used in the game.  
+**NOTE**: Science reports are limited to 300 characters, including spaces.
 
-1. Think of a message you'd like to add to an experiment.
-2. Decide how specific to a planet/situation/circumstance/biome you message should be linked.
-3. Create an issue to the main repo and we'll insert it from there.
+* Decide the specific biome/experiment/situation combination that you would like your report to be utilized in. A helpful list of eID tags and their available combinations  can be found [[here|Situational science and eIDs]].
 
-We'd appreciate if you'd stick to the following format:
+## Minimal number of reports
+_Please use this method only if you want to add a report or two. For more extensive additions please use the second method listed below._
 
-```
-eID: atmosphereAnalysis
-KerbinSrfLandedLaunchPad = The atmosphere heats up exponentially. Someone must have misread the manual again.
-```
+* Open a new issue with the [main repo](https://github.com/DuoDex/CrowdSourcedScience/issues) and we'll insert it for you.
+* Thank the moderator, the repository manager, and the Git mascot Octocat for doing your work for you ;)
 
-## Pull Request
-1. Think of a message you'd like to add to an experiment.
-2. Decide how specific to a planet/situation/circumstance/biome you message should be linked.
-3. Open the relative file you'd like to add your message to and insert it (if that file in itself is sorted by situation/circumstance we'd appreciate if you stick to it).
-4. Push the changes to your repo on GitHub and then create a Pull Request to the main repo.
+Please be aware that we need to know where you intend your science report to be utilized in-game. For this reason you must include the following information when submitting additions by this method:
+
+* The planet that your report applies to.
+
+* The biome that your report applies to.
+
+* The eID/experiment that your report applies to.
+
+* The situation that your report applies to (ex: landed, flying, in space).
+
+* And of course, the text of your science report.
+
+## Multiple reports
+
+* Fork and clone the [main repo](https://github.com/DuoDex/CrowdSourcedScience). Details on how to do so were covered [here](https://help.github.com/articles/set-up-git/).
+
+* Navigate to the appropriate file you wish to add your report to using the handy planet/biome/eID.cfg directory structure that harryyoung set up.
+
+* Edit said file with your report text using the handy framework that madsailor setup inside the file.
+
+* Commit your edits, push them to your fork on Github, and send a pull request [here](https://github.com/DuoDex/CrowdSourcedScience/pulls).
+
+* Thank the moderator, the repository manager, and the Git mascot Octocat, then revel in your new-found glory.
+
+**Thanks for contributing!**  
+After all, Crowd Sourced Science wouldn't exist without the crowd.
