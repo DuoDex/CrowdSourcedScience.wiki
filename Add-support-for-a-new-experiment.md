@@ -27,8 +27,7 @@ Before you start you will need to know the experiment ID (eID for short) of the 
 ```
 @EXPERIMENT_DEFINITION[*]:HAS[#id["eID"]]
 {
-    !RESULTS {}
-    RESULTS
+    %RESULTS
     {
         //default = Your science report text here.
         //LAST_ENTRY
