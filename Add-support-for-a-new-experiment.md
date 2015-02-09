@@ -4,7 +4,7 @@ Before you start you will need to know the experiment ID (eID for short) of the 
 
 * Create a new file called "eID".cfg using the eID of your experiment
 
-* Insert the following block of text into that file and replace the "eID" with your eID, and "Insert a list..." with your combinations:
+* Insert the following block of text into that file and replace the "eID" with your eID, and "Insert a list..." with your situation/biome combinations:
 ```
 @EXPERIMENT_DEFINITION[*]:HAS[#id["eID"]]
 {
@@ -15,15 +15,17 @@ Before you start you will need to know the experiment ID (eID for short) of the 
         // situational science that is available for this body. You may
         // copy-paste and remove '//' to add your entry. Please add your
         // entry just before '//LAST_ENTRY' or with similar entries.
-        // "Insert a list of valid combinations of planet/biome/situation for this experiment here"
+        // "Insert a list of valid planet/biome/situation combinations here"
         //LAST_ENTRY
     }
 }
 ```
+**NOTE**: The situations available for your experiment can be determined by matching the situation and biome masks found under ```situationMask = ##``` and ```biomeMask = ##``` in the cfg with the table [here](http://forum.kerbalspaceprogram.com/threads/53025-Science-and-mods!)  
+
 * Place a copy of the file in every default and biome folder for each planet. If the experiment is insensitive to a biome in all situations you may simply add it to the default folder.  
 **NOTE**: If the experiment is planet specific at most (e.g. SCANSat) you may skip this step.
 
-* Place a copy in the 000_default folder and replace the contents with:
+* Place a copy in the 000_default folder and replace the contents with the following (replacing "eID" with your eID):
 ```
 @EXPERIMENT_DEFINITION[*]:HAS[#id["eID"]]
 {

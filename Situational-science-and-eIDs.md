@@ -2,56 +2,39 @@ Science Data is available in different situations for each planetary body. The f
 
 ## Available on all planets
 **eID = crewReport**  
-YourplanetSrfLandedYourbiome  
-YourplanetFlyingLowYourbiome  
-YourplanetFlyingHigh  
+YourplanetSrfLandedYourbiome   
 YourplanetInSpaceLow  
 YourplanetInSpaceHigh  
-YourplanetSrfSplashedYouroceanbiome (Ocean biome only)
 
 **eID = evaReport**  
-YourplanetSrfLandedYourbiome  
-YourplanetFlyingLowYourbiome  
-YourplanetFlyingHigh  
+YourplanetSrfLandedYourbiome   
 YourplanetInSpaceLowYourbiome  
 YourplanetInSpaceHigh  
-YourplanetSrfSplashedYouroceanbiome (Ocean biome only)
 
 **eID = gravityScan**  
 YourplanetSrfLandedYourbiome  
 YourplanetInSpaceLowYourbiome  
 YourplanetInSpaceHighYourbiome  
-YourplanetSrfSplashedYouroceanbiome (Ocean biome only)
 
 **eID = mobileMaterialsLab**  
-YourplanetSrfLandedYourbiome  
-YourplanetFlyingLow  
-YourplanetFlyingHigh  
+YourplanetSrfLandedYourbiome   
 YourplanetInSpaceLow  
 YourplanetInSpaceHigh  
-YourplanetSrfSplashedYouroceanbiome (Ocean biome only)
 
 **eID = mysteryGoo**  
-YourplanetSrfLandedYourbiome  
-YourplanetFlyingLow  
-YourplanetFlyingHigh  
+YourplanetSrfLandedYourbiome    
 YourplanetInSpaceLow  
 YourplanetInSpaceHigh  
-YourplanetSrfSplashedYouroceanbiome (Ocean biome only)
 
 **eID = seismicScan**  
 YourplanetSrfLandedYourbiome
 
 **eID = surfaceSample**  
 YourplanetSrfLandedYourbiome  
-YourplanetSrfSplashedYouroceanbiome (Ocean biome only)
 
 **eID = temperatureScan**  
-YourplanetSrfLandedYourbiome  
-YourplanetFlyingLowYourbiome  
-YourplanetFlyingHigh  
+YourplanetSrfLandedYourbiome    
 YourplanetInSpaceLow  
-YourplanetSrfSplashedYouroceanbiome (Ocean biome only)
 
 ## Available on atmospheric planets only
 **eID = atmosphereAnalysis**  
@@ -63,4 +46,35 @@ YourplanetFlyingHighYourbiome
 YourplanetSrfLandedYourbiome  
 YourplanetFlyingLow  
 YourplanetFlyingHigh  
+YourplanetSrfSplashedYouroceanbiome (Ocean biome only)
+
+**eID = crewReport**  
+YourplanetFlyingLowYourbiome  
+YourplanetFlyingHigh  
+YourplanetSrfSplashedYouroceanbiome (Ocean biome only)  
+
+**eID = evaReport**  
+YourplanetFlyingLowYourbiome  
+YourplanetFlyingHigh  
+YourplanetSrfSplashedYouroceanbiome (Ocean biome only)  
+
+**eID = gravityScan**  
+YourplanetSrfSplashedYouroceanbiome (Ocean biome only)  
+
+**eID = mobileMaterialsLab**    
+YourplanetFlyingLow  
+YourplanetFlyingHigh    
+YourplanetSrfSplashedYouroceanbiome (Ocean biome only)
+
+**eID = mysteryGoo**    
+YourplanetFlyingLow  
+YourplanetFlyingHigh    
+YourplanetSrfSplashedYouroceanbiome (Ocean biome only)
+
+**eID = surfaceSample**   
+YourplanetSrfSplashedYouroceanbiome (Ocean biome only)
+
+**eID = temperatureScan**   
+YourplanetFlyingLowYourbiome  
+YourplanetFlyingHigh    
 YourplanetSrfSplashedYouroceanbiome (Ocean biome only)

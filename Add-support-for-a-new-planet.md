@@ -7,19 +7,26 @@ This is actually simpler than adding an experiment to CSS in terms of workload. 
 
 * Edit the files in the default folder to contain the following between the curly braces after ``%RESULTS``, replacing 'Yourplanet' with your planets name:
 ```
+// Science Data is available in different situations for each
+// planetary body. Please use this framework as a guide to the
+// situational science that is available for this body. You may
+// copy-paste and remove '//' to add your entry. Please add your
+// entry just before '//LAST_ENTRY' or with similar entries.
 //YourplanetSrfLanded = Your science report text here.
-//YourplanetFlying = Your science report text here.
-//YourplanetInSpace = Your science report text here.
+//YourplanetFlyingLow = Your science report text here.
+//YourplanetFlyingHigh = Your science report text here.
+//YourplanetInSpaceLow = Your science report text here.
+//YourplanetInSpaceHigh = Your science report text here.
 ```
-**NOTE**: If your planet has an ocean biome also add ``//YourplanetSplashed = Your science report text here.`` here.
+**NOTE**: If your planet has an ocean biome also add ``//YourplanetSrfSplashed = Your science report text here.`` here.
 
 * Edit the files in the biome folder you saved (and the ocean biome folder if applicable) to reflect the name of your planet.  
-e.g.: ``EelooSrfLanded -> YourplanetSrfLanded``
+e.g.: ``YourplanetSrfLanded -> EelooSrfLanded``
 
 * Duplicate this biome-specific folder until there are as many folders as the planet has biomes (in addition to the default folder).
 
 * Rename the folders to match the biomes of your planet, and edit the files inside to reflect the names of your biomes.  
-e.g.: ``YourplanetSrfLandedHighlands -> YourplanetSrfLandedYourbiome``
+e.g.: ``YourplanetSrfLandedYourbiome -> YourplanetSrfLandedHighlands``
 
 * Note your planet name and the mod it is attached to in modlist.txt so that we can track which mods CSS supports.
 
