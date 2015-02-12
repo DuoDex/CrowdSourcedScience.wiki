@@ -20,13 +20,21 @@ Before you start you will need to know the experiment ID (eID for short) of the 
     }
 }
 ```
-**NOTE**: The situations available for your experiment can be determined by matching the situation and biome masks found under ```situationMask = ##``` and ```biomeMask = ##``` in the cfg with the table [here](http://forum.kerbalspaceprogram.com/threads/53025-Science-and-mods!)  
+**NOTE**: The situations available for your experiment can be determined by matching the situation and biome masks found under ```situationMask = ##``` and ```biomeMask = ##``` in the cfg with the table [here](http://forum.kerbalspaceprogram.com/threads/53025-Science-and-mods!).  
+
+* Add ```//There are additional situations listed in 'Location biomes.txt'``` to the boilerplate above in planets/kerbin/KSC.
 
 * Place a copy of the file in every default and biome folder for each planet. If the experiment is insensitive to a biome in all situations you may simply add it to the default folder.  
 **NOTE**: If the experiment is planet specific at most (e.g. SCANSat) you may skip this step.
 
-* Place a copy in the 000_default folder and replace the contents with the following (replacing "eID" with your eID):
+* Place a copy of the following in the 000_default folder, replacing 'Newmod', 'Author', 'threadID', '##' and 'eID with appropriate values:
 ```
+// This file adds support for the 'Newmod' mod by 'Author'.
+// http://forum.kerbalspaceprogram.com/threads/'threadID'
+//
+// There are '##' experiments available. Additional files supporting this mod are
+// located throughout as 'eID'.cfg.
+
 @EXPERIMENT_DEFINITION[*]:HAS[#id["eID"]]
 {
     %RESULTS
