@@ -35,7 +35,7 @@ Before you start you will need to know the experiment ID (eID for short) of the 
 // There are '##' experiments available. Additional files supporting this mod are
 // located throughout as 'eID'.cfg.
 
-@EXPERIMENT_DEFINITION[*]:HAS[#id["eID"]]
+@EXPERIMENT_DEFINITION:HAS[#id["eID"]]
 {
     %RESULTS
     {
