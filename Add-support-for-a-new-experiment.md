@@ -6,7 +6,7 @@ Before you start you will need to know the experiment ID (eID for short) of the 
 
 * Insert the following block of text into that file and replace the "eID" with your eID, and "Insert a list..." with your situation/biome combinations:
 ```
-@EXPERIMENT_DEFINITION[*]:HAS[#id["eID"]]
+@EXPERIMENT_DEFINITION:HAS[#id["eID"]]
 {
     %RESULTS
     {
