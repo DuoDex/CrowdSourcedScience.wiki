@@ -1,1 +1,1 @@
-Go back to the [[Home Page|Home]] or go to the [Forum Thread](http://forum.kerbalspaceprogram.com/threads/102373)
+Go back to the [[Home Page|Home]] or go to the [Forum Thread](https://forum.kerbalspaceprogram.com/index.php?/topic/92332-css/)
