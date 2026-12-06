@@ -3,5 +3,6 @@
 
 **Contributing**
 * [[Science reports|Add a science report]]
+* [[Style guide|Style guide]]
 * [[New experiment|Add support for a new experiment]]
 * [[New planet|Add support for a new planet]]
